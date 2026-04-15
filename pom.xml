@@ -1,0 +1,27 @@
+package util;
+
+public class Session {
+    public static String rollNo;
+    public static String username;
+    public static String role;
+
+    public static void login(String roll, String name, String userRole) {
+        rollNo = roll;
+        username = name;
+        role = userRole;
+    }
+
+    public static void logout() {
+        rollNo = null;
+        username = null;
+        role = null;
+    }
+
+    public static boolean isLoggedIn() {
+        return username != null;
+    }
+
+    public static boolean isAdmin() {
+        return "Admin".equals(role);
+    }
+}
